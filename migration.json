@@ -171,9 +171,66 @@
       "local_additions": [],
       "original_files_byte_identical": true,
       "full_history_preserved": true
+    },
+    {
+      "repository": "HackFPMI",
+      "title": "HackFPMI: поиск и ответы по письмам",
+      "source_private": true,
+      "source_url": "https://github.com/ssd2008/HackFPMI",
+      "source_default_branch": "main",
+      "source_head": "7e18caca16ce9d87d84bee345b06c48b429d1bf1",
+      "destination_branch": "codex/HackFPMI",
+      "destination_head": "63c99c8c86189d48e71f9555f92c9b9fd60da065",
+      "source_files": 98,
+      "branches": [
+        {
+          "source_ref": "refs/heads/archive/rank-models",
+          "source_sha": "3339ab69e6a2441661081add0dd73a5cc89a715a",
+          "destination_branch": "codex/HackFPMI--archive/rank-models"
+        },
+        {
+          "source_ref": "refs/heads/codex/ood-validation-pool",
+          "source_sha": "2e440b91d22660691e947590e106e234ce263ef6",
+          "destination_branch": "codex/HackFPMI--codex/ood-validation-pool"
+        },
+        {
+          "source_ref": "refs/heads/codex/pages-mac-backend",
+          "source_sha": "9e29e8261b14bf90c0e64e326fbe4fcdfe49ff5c",
+          "destination_branch": "codex/HackFPMI--codex/pages-mac-backend"
+        },
+        {
+          "source_ref": "refs/heads/datasets",
+          "source_sha": "5fe3f5d3739ac523d0b4088f15eef4b50391dd28",
+          "destination_branch": "codex/HackFPMI--datasets"
+        },
+        {
+          "source_ref": "refs/heads/main",
+          "source_sha": "7e18caca16ce9d87d84bee345b06c48b429d1bf1",
+          "destination_branch": "codex/HackFPMI"
+        },
+        {
+          "source_ref": "refs/heads/search/robust-ranking",
+          "source_sha": "cd0e0eff7de49540fd052022c661765228386fbd",
+          "destination_branch": "codex/HackFPMI--search/robust-ranking"
+        },
+        {
+          "source_ref": "refs/heads/tests",
+          "source_sha": "e184002b14f287948954b64dfb0c3789e29a7115",
+          "destination_branch": "codex/HackFPMI--tests"
+        }
+      ],
+      "tags": [],
+      "presentations": [],
+      "pdf_materials": [
+        "data/vk-mail-search.pdf"
+      ],
+      "local_additions": [],
+      "original_files_byte_identical": false,
+      "full_history_preserved": false,
+      "sanitized_history_preserved": true
     }
   ],
-  "updated": "2026-10-23",
+  "updated": "2026-12-06",
   "excluded_private_forks": [
     {
       "repository": "pulse",
