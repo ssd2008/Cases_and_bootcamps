@@ -5,3 +5,7 @@ __pycache__/
 .DS_Store
 
 /datasets/local/
+
+# Local mailbox exports
+/data/Sergey-mails.jsonl
+/data/Kirill-mails.jsonl
